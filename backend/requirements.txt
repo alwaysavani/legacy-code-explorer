@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+pydantic-settings
+neo4j
+qdrant-client
+langchain
+langgraph
+langchain-google-genai
+tree-sitter==0.20.1
+tree-sitter-python==0.20.1
+GitPython
+python-dotenv
+google-generativeai
+pydantic
